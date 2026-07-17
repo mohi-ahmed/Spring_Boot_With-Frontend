@@ -1,0 +1,162 @@
+2026-07-16T14:37:52.846+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Starting SpringBootWithFrontendApplication using Java 25.0.3 with PID 13560 (E:\Advace Java Noor Sir Class\Spring Boot With Frontend\target\classes started by LENOVO in E:\Advace Java Noor Sir Class\Spring Boot With Frontend)
+2026-07-16T14:37:52.853+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-07-16T14:37:52.940+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-16T14:37:52.940+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-16T14:37:53.996+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 5782 (http)
+2026-07-16T14:37:54.013+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-16T14:37:54.014+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-16T14:37:54.073+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1131 ms
+2026-07-16T14:37:54.213+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-07-16T14:37:54.948+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 5782 (http) with context path '/'
+2026-07-16T14:37:54.965+06:00  INFO 13560 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Started SpringBootWithFrontendApplication in 2.732 seconds (process running for 3.884)
+2026-07-16T14:38:22.575+06:00  INFO 13560 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-16T14:38:22.576+06:00  INFO 13560 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-16T14:38:22.579+06:00  INFO 13560 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-07-16T14:38:59.322+06:00  INFO 13560 --- [Spring Boot With Frontend] [http-nio-5782-exec-3] c.sparktech.springboot.IndexController   : this is the registration formRegistration(studentName=Mohi, studentIds=null, password=123456789)
+2026-07-16T14:38:59.323+06:00 ERROR 13560 --- [Spring Boot With Frontend] [http-nio-5782-exec-3] c.sparktech.springboot.IndexController   : This is the registration form errorRegistration(studentName=Mohi, studentIds=null, password=123456789)
+2026-07-16T14:41:34.597+06:00  INFO 13560 --- [Spring Boot With Frontend] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-16T14:41:34.606+06:00  INFO 13560 --- [Spring Boot With Frontend] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-07-16T14:41:37.698+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Starting SpringBootWithFrontendApplication using Java 25.0.3 with PID 12540 (E:\Advace Java Noor Sir Class\Spring Boot With Frontend\target\classes started by LENOVO in E:\Advace Java Noor Sir Class\Spring Boot With Frontend)
+2026-07-16T14:41:37.702+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-07-16T14:41:37.775+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-16T14:41:37.776+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-16T14:41:38.724+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 5782 (http)
+2026-07-16T14:41:38.747+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-16T14:41:38.747+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-16T14:41:38.786+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1008 ms
+2026-07-16T14:41:38.930+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-07-16T14:41:39.537+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 5782 (http) with context path '/'
+2026-07-16T14:41:39.550+06:00  INFO 12540 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Started SpringBootWithFrontendApplication in 2.4 seconds (process running for 3.279)
+2026-07-16T14:41:53.871+06:00  INFO 12540 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-16T14:41:53.873+06:00  INFO 12540 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-16T14:41:53.875+06:00  INFO 12540 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-07-16T14:41:53.972+06:00  INFO 12540 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] c.sparktech.springboot.IndexController   : this is the registration formRegistration(studentName=Mohi, studentIds=null, password=098765432)
+2026-07-16T14:41:53.973+06:00 ERROR 12540 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] c.sparktech.springboot.IndexController   : This is the registration form errorRegistration(studentName=Mohi, studentIds=null, password=098765432)
+2026-07-16T14:45:46.433+06:00  INFO 12540 --- [Spring Boot With Frontend] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-16T14:45:46.447+06:00  INFO 12540 --- [Spring Boot With Frontend] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-07-16T14:45:51.725+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Starting SpringBootWithFrontendApplication using Java 25.0.3 with PID 7740 (E:\Advace Java Noor Sir Class\Spring Boot With Frontend\target\classes started by LENOVO in E:\Advace Java Noor Sir Class\Spring Boot With Frontend)
+2026-07-16T14:45:51.728+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-07-16T14:45:51.790+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-16T14:45:51.791+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-16T14:45:52.807+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 5782 (http)
+2026-07-16T14:45:52.826+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-16T14:45:52.827+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-16T14:45:52.890+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1098 ms
+2026-07-16T14:45:53.007+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-07-16T14:45:53.414+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 5782 (http) with context path '/'
+2026-07-16T14:45:53.422+06:00  INFO 7740 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Started SpringBootWithFrontendApplication in 2.238 seconds (process running for 3.09)
+2026-07-16T14:46:00.524+06:00  INFO 7740 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-16T14:46:00.526+06:00  INFO 7740 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-16T14:46:00.528+06:00  INFO 7740 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-07-16T14:46:10.204+06:00  INFO 7740 --- [Spring Boot With Frontend] [http-nio-5782-exec-5] c.sparktech.springboot.IndexController   : this is the registration formRegistration(studentName=Mohi, studentId=001, password=123456)
+2026-07-16T14:46:10.205+06:00 ERROR 7740 --- [Spring Boot With Frontend] [http-nio-5782-exec-5] c.sparktech.springboot.IndexController   : This is the registration form errorRegistration(studentName=Mohi, studentId=001, password=123456)
+2026-07-16T14:47:50.229+06:00  INFO 7740 --- [Spring Boot With Frontend] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-16T14:47:50.239+06:00  INFO 7740 --- [Spring Boot With Frontend] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-07-16T14:47:52.944+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Starting SpringBootWithFrontendApplication using Java 25.0.3 with PID 10320 (E:\Advace Java Noor Sir Class\Spring Boot With Frontend\target\classes started by LENOVO in E:\Advace Java Noor Sir Class\Spring Boot With Frontend)
+2026-07-16T14:47:52.947+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-07-16T14:47:53.001+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-16T14:47:53.001+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-16T14:47:53.954+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 5782 (http)
+2026-07-16T14:47:53.983+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-16T14:47:53.984+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-16T14:47:54.028+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1026 ms
+2026-07-16T14:47:54.141+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-07-16T14:47:54.446+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 5782 (http) with context path '/'
+2026-07-16T14:47:54.453+06:00  INFO 10320 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Started SpringBootWithFrontendApplication in 2.091 seconds (process running for 2.966)
+2026-07-16T14:48:02.061+06:00  INFO 10320 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-16T14:48:02.062+06:00  INFO 10320 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-16T14:48:02.064+06:00  INFO 10320 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-07-16T14:48:26.793+06:00  INFO 10320 --- [Spring Boot With Frontend] [http-nio-5782-exec-6] c.sparktech.springboot.IndexController   : this is the registration formRegistration(studentName=null, studentId=null, password=null)
+2026-07-16T14:48:26.794+06:00 ERROR 10320 --- [Spring Boot With Frontend] [http-nio-5782-exec-6] c.sparktech.springboot.IndexController   : This is the registration form errorRegistration(studentName=null, studentId=null, password=null)
+2026-07-16T14:49:44.709+06:00  INFO 10320 --- [Spring Boot With Frontend] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-16T14:49:44.722+06:00  INFO 10320 --- [Spring Boot With Frontend] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-07-16T14:49:49.778+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Starting SpringBootWithFrontendApplication using Java 25.0.3 with PID 13876 (E:\Advace Java Noor Sir Class\Spring Boot With Frontend\target\classes started by LENOVO in E:\Advace Java Noor Sir Class\Spring Boot With Frontend)
+2026-07-16T14:49:49.784+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-07-16T14:49:49.839+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-16T14:49:49.840+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-16T14:49:50.727+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 5782 (http)
+2026-07-16T14:49:50.751+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-16T14:49:50.752+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-16T14:49:50.797+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 956 ms
+2026-07-16T14:49:50.916+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-07-16T14:49:51.265+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 5782 (http) with context path '/'
+2026-07-16T14:49:51.273+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Started SpringBootWithFrontendApplication in 2.018 seconds (process running for 2.832)
+2026-07-16T14:50:11.669+06:00  INFO 13876 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-16T14:50:11.670+06:00  INFO 13876 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-16T14:50:11.672+06:00  INFO 13876 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-07-16T14:50:11.755+06:00  INFO 13876 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] c.sparktech.springboot.IndexController   : this is the registration formRegistration(x=Mostofa, y=12344, password=null)
+2026-07-16T14:50:11.756+06:00 ERROR 13876 --- [Spring Boot With Frontend] [http-nio-5782-exec-1] c.sparktech.springboot.IndexController   : This is the registration form errorRegistration(x=Mostofa, y=12344, password=null)
+2026-07-16T15:01:07.370+06:00  INFO 13876 --- [Spring Boot With Frontend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 1 deletion, 1 modification)
+2026-07-16T15:01:07.382+06:00  INFO 13876 --- [Spring Boot With Frontend] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-16T15:01:07.399+06:00  INFO 13876 --- [Spring Boot With Frontend] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-07-16T15:01:07.610+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Starting SpringBootWithFrontendApplication using Java 25.0.3 with PID 13876 (E:\Advace Java Noor Sir Class\Spring Boot With Frontend\target\classes started by LENOVO in E:\Advace Java Noor Sir Class\Spring Boot With Frontend)
+2026-07-16T15:01:07.610+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-07-16T15:01:08.034+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 5782 (http)
+2026-07-16T15:01:08.037+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-16T15:01:08.038+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-16T15:01:08.085+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 467 ms
+2026-07-16T15:01:08.105+06:00  WARN 13876 --- [Spring Boot With Frontend] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'indexController': Lookup method resolution failed
+2026-07-16T15:01:08.106+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-07-16T15:01:08.123+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-07-16T15:01:08.160+06:00 ERROR 13876 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'indexController': Lookup method resolution failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.checkLookupMethods(AutowiredAnnotationBeanPostProcessor.java:482) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.determineCandidateConstructors(AutowiredAnnotationBeanPostProcessor.java:352) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.determineConstructorsFromBeanPostProcessors(AbstractAutowireCapableBeanFactory.java:1319) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1216) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:565) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1225) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1191) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121) ~[spring-beans-7.0.8.jar:7.0.8]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:994) ~[spring-context-7.0.8.jar:7.0.8]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.8.jar:7.0.8]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.1.0.jar:4.1.0]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.1.0.jar:4.1.0]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.1.0.jar:4.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.1.0.jar:4.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.1.0.jar:4.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.1.0.jar:4.1.0]
+	at com.sparktech.springboot.SpringBootWithFrontendApplication.main(SpringBootWithFrontendApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52) ~[spring-boot-devtools-4.1.0.jar:4.1.0]
+Caused by: java.lang.IllegalStateException: Failed to introspect Class [com.sparktech.springboot.IndexController] from ClassLoader [org.springframework.boot.devtools.restart.classloader.RestartClassLoader@12e9ab31]
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:483) ~[spring-core-7.0.8.jar:7.0.8]
+	at org.springframework.util.ReflectionUtils.doWithLocalMethods(ReflectionUtils.java:320) ~[spring-core-7.0.8.jar:7.0.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.checkLookupMethods(AutowiredAnnotationBeanPostProcessor.java:460) ~[spring-beans-7.0.8.jar:7.0.8]
+	... 24 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: com/sparktech/springboot/Registration
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method) ~[na:na]
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3010) ~[na:na]
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2329) ~[na:na]
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:465) ~[spring-core-7.0.8.jar:7.0.8]
+	... 26 common frames omitted
+Caused by: java.lang.ClassNotFoundException: com.sparktech.springboot.Registration
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:580) ~[na:na]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490) ~[na:na]
+	at java.base/java.lang.Class.forName0(Native Method) ~[na:na]
+	at java.base/java.lang.Class.forName(Class.java:547) ~[na:na]
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:123) ~[spring-boot-devtools-4.1.0.jar:4.1.0]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490) ~[na:na]
+	... 30 common frames omitted
+
+2026-07-16T15:01:11.622+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Starting SpringBootWithFrontendApplication using Java 25.0.3 with PID 13876 (E:\Advace Java Noor Sir Class\Spring Boot With Frontend\target\classes started by LENOVO in E:\Advace Java Noor Sir Class\Spring Boot With Frontend)
+2026-07-16T15:01:11.623+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-07-16T15:01:11.758+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 5782 (http)
+2026-07-16T15:01:11.760+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-16T15:01:11.761+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-16T15:01:11.800+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 175 ms
+2026-07-16T15:01:11.853+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-07-16T15:01:11.990+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 5782 (http) with context path '/'
+2026-07-16T15:01:11.997+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] c.s.s.SpringBootWithFrontendApplication  : Started SpringBootWithFrontendApplication in 0.391 seconds (process running for 683.556)
+2026-07-16T15:01:12.001+06:00  INFO 13876 --- [Spring Boot With Frontend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-07-16T20:18:39.150+06:00  INFO 13876 --- [Spring Boot With Frontend] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-16T20:18:39.161+06:00  INFO 13876 --- [Spring Boot With Frontend] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
